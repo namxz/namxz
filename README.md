@@ -1,10 +1,10 @@
 ## Hi there 👋
 
-Systems software engineer focused on low-level performance, distributed systems, and self-hosted infrastructure — **[namxs.com](https://namxs.com)**
+Systems software engineer focused on low-level performance, distributed systems, and self-hosted infrastructure — **[namxz.com](https://namxz.com)**
 
 - 🔭 **Currently building:** A C++ chess engine (alpha-beta pruning, Zobrist hashing, transposition tables, WebAssembly browser runtime), a distributed key-value store with leader election and fault-injection testing, and a custom B+ tree / LRU buffer-pool database engine
 - ⚙️ **Core stack:** C++, Rust, Python, WebAssembly, Docker, Linux
-- 🌐 **Portfolio & live demos:** [namxs.com](https://namxs.com)
+- 🌐 **Portfolio & live demos:** [namxz.com](https://namxz.com)
 
-| [![namxs-dev's GitHub stats](https://github-readme-stats.vercel.app/api?username=namxs-dev&show_icons=true&rank_icon=github&count_private=true&theme=dark&hide_border=true)](https://github.com/namxs-dev) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=namxs-dev&layout=compact&theme=dark&hide_border=true)](https://github.com/namxs-dev) |
+| [![namxz's GitHub stats](https://github-readme-stats.vercel.app/api?username=namxz&show_icons=true&rank_icon=github&count_private=true&theme=dark&hide_border=true)](https://github.com/namxz) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=namxz&layout=compact&theme=dark&hide_border=true)](https://github.com/namxz) |
 | :---: | :---: |
