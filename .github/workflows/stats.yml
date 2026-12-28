@@ -1,0 +1,48 @@
+name: Update stats cards
+
+on:
+  schedule:
+    - cron: "23 5 * * 1" # Mondays at 05:23 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/stats.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate the stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&theme=dark&hide_border=true
+          path: profile/stats.svg
+          token: ${{ github.token }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      - name: Generate the top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=dark&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ github.token }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      - name: Commit the cards if they changed
+        run: |
+          git add profile
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): update stats cards"
+          git push
